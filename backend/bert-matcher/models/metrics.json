@@ -1,0 +1,1 @@
+{"accuracy": 0.7967, "precision": 0.6935, "recall": 0.808, "f1": 0.7464, "specificity": 0.79, "tp": 2693, "tn": 4477, "fp": 1190, "fn": 640, "total": 9000}
